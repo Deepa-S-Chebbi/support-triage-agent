@@ -58,5 +58,3 @@ docker compose up --build -d
 Open the API documentation at **http://localhost:8000/docs** to test the agent.
 
 ---
-
-**Lina Hamad** · [Portfolio](https://portfolio-lina-bd56.vercel.app/) · [GitHub](https://github.com/Lina-hamad24) · [LinkedIn](https://www.linkedin.com/in/lina-hamad-/)
